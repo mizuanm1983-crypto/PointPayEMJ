@@ -1,6 +1,6 @@
 # PointPay
 
-PointPay ialah aplikasi web yang membantu keluarga mengurus tugasan harian anak. Anak boleh hantar bukti tugasan, kumpul mata selepas semakan ibu bapa dan tebus ganjaran seperti masa skrin tambahan.
+PointPay ialah aplikasi web yang membantu ibu bapa mengurus tugasan harian anak. Anak boleh hantar bukti tugasan, kumpul mata selepas semakan ibu bapa dan tebus ganjaran seperti masa skrin tambahan.
 
 **[Buka demo PointPay](https://pointpay-demo.web.app/)**
 
